@@ -1,0 +1,5 @@
+{
+  "name": "HandyConnect",
+  "description": "A web application to connect users with local handymen, featuring service advertisement, search, and booking capabilities. Includes AI-powered assistance for service descriptions.",
+  "requestFramePermissions": []
+}
